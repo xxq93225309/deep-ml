@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 6 problems · 1 labs · 0 math · 1 intuition
+**9** solved · 6 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-29 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
+| [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-29 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 
 ---
 
