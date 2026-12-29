@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:27:11.579Z",
+  "generated_at": "2026-12-29T07:28:48.320Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -154,6 +154,19 @@
       "path": "math/0132-adam-bias-correction",
       "first_solved_at": "2026-12-29T07:27:10.946Z",
       "last_pushed_at": "2026-12-29T07:27:10.946Z"
+    },
+    "problem:146": {
+      "kind": "problem",
+      "id": "146",
+      "title": "Momentum Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/146",
+      "path": "problems/0146-momentum-optimizer",
+      "first_solved_at": "2026-12-29T07:28:47.617Z",
+      "last_pushed_at": "2026-12-29T07:28:47.617Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }

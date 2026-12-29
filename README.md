@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 6 problems · 1 labs · 1 math · 4 intuition
+**13** solved · 7 problems · 1 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build an MLP with nn.Sequential](https://www.deep-ml.com/problems/887) | easy | 2026-12-29 | [solution](problems/0887-build-an-mlp-with-nn-sequential) |
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-12-29 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-12-29 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
+| [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-12-29 | [solution](problems/0146-momentum-optimizer) |
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-29 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
 
 ## Labs
