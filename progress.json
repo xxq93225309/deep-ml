@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:50:18.318Z",
+  "generated_at": "2026-12-29T08:01:02.411Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -206,6 +206,19 @@
       "last_pushed_at": "2026-12-29T07:50:17.373Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:197": {
+      "kind": "problem",
+      "id": "197",
+      "title": "Gradient Clipping by Global Norm",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/197",
+      "path": "problems/0197-gradient-clipping-by-global-norm",
+      "first_solved_at": "2026-12-29T08:01:01.610Z",
+      "last_pushed_at": "2026-12-29T08:01:01.610Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
