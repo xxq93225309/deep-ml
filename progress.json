@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:02:45.184Z",
+  "generated_at": "2026-12-29T07:07:38.519Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-29T07:02:44.619Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:one-bad-batch": {
+      "kind": "intuition",
+      "id": "one-bad-batch",
+      "title": "One bad batch",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/one-bad-batch",
+      "path": "intuition/one-bad-batch-one-bad-batch",
+      "first_solved_at": "2026-12-29T07:07:37.883Z",
+      "last_pushed_at": "2026-12-29T07:07:37.883Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
