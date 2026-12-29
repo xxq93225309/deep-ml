@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:07:38.519Z",
+  "generated_at": "2026-12-29T07:27:11.579Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -143,6 +143,17 @@
       "last_pushed_at": "2026-12-29T07:07:37.883Z",
       "language": "python",
       "lines": 13
+    },
+    "math:132": {
+      "kind": "math",
+      "id": "132",
+      "title": "Adam Bias Correction",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/132",
+      "path": "math/0132-adam-bias-correction",
+      "first_solved_at": "2026-12-29T07:27:10.946Z",
+      "last_pushed_at": "2026-12-29T07:27:10.946Z"
     }
   }
 }

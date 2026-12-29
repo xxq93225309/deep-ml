@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 6 problems · 1 labs · 0 math · 4 intuition
+**12** solved · 6 problems · 1 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-12-29 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-29 | [solution](math/0132-adam-bias-correction) |
 
 ## Intuition
 
