@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 6 problems · 1 labs · 0 math · 0 intuition
+**8** solved · 6 problems · 1 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-12-29 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-29 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 
 ---
 
