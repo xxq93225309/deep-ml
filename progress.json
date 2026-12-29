@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:45:39.315Z",
+  "generated_at": "2026-12-29T07:50:18.318Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -193,6 +193,19 @@
       "last_pushed_at": "2026-12-29T07:45:38.722Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:155": {
+      "kind": "problem",
+      "id": "155",
+      "title": "CosineAnnealingLR Learning Rate Scheduler",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/155",
+      "path": "problems/0155-cosineannealinglr-learning-rate-scheduler",
+      "first_solved_at": "2026-12-29T07:50:17.373Z",
+      "last_pushed_at": "2026-12-29T07:50:17.373Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
