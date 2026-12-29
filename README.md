@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 7 problems · 1 labs · 1 math · 4 intuition
+**14** solved · 8 problems · 1 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-12-29 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-12-29 | [solution](problems/0146-momentum-optimizer) |
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-29 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
+| [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-29 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 
 ## Labs
 
