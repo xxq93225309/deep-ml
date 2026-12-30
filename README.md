@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 17 problems · 2 labs · 4 math · 10 intuition
+**34** solved · 18 problems · 2 labs · 4 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-29 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-30 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-12-29 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
+| [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-30 | [solution](problems/0151-dropout-layer) |
 | [Gradient Clipping by Global Norm](https://www.deep-ml.com/problems/197) | medium | 2026-12-29 | [solution](problems/0197-gradient-clipping-by-global-norm) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-29 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement AdamW Optimizer Step](https://www.deep-ml.com/problems/169) | medium | 2026-12-29 | [solution](problems/0169-implement-adamw-optimizer-step) |
