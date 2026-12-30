@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:21:54.966Z",
+  "generated_at": "2026-12-30T01:30:51.000Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -382,6 +382,19 @@
       "last_pushed_at": "2026-12-30T01:21:54.344Z",
       "language": "python",
       "lines": 23
+    },
+    "lab:10": {
+      "kind": "lab",
+      "id": "10",
+      "title": "Design Your Own Attention Mechanism",
+      "difficulty": "medium",
+      "category": "Attention & Transformers",
+      "url": "https://www.deep-ml.com/labs/10",
+      "path": "labs/0010-design-your-own-attention-mechanism",
+      "first_solved_at": "2026-12-30T01:30:50.403Z",
+      "last_pushed_at": "2026-12-30T01:30:50.403Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 17 problems · 1 labs · 4 math · 8 intuition
+**31** solved · 17 problems · 2 labs · 4 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-12-29 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
+| [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-30 | [solution](labs/0010-design-your-own-attention-mechanism) |
 
 ## Math
 
