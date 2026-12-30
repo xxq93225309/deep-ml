@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:06:54.005Z",
+  "generated_at": "2026-12-30T01:09:23.521Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -343,6 +343,19 @@
       "last_pushed_at": "2026-12-30T01:06:53.211Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:107": {
+      "kind": "problem",
+      "id": "107",
+      "title": "Implement Masked Self-Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/107",
+      "path": "problems/0107-implement-masked-self-attention",
+      "first_solved_at": "2026-12-30T01:09:22.722Z",
+      "last_pushed_at": "2026-12-30T01:09:22.722Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
