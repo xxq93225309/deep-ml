@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:27:00.804Z",
+  "generated_at": "2026-12-30T07:48:24.920Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -486,6 +486,19 @@
       "last_pushed_at": "2026-12-30T07:27:00.130Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:491": {
+      "kind": "problem",
+      "id": "491",
+      "title": "Build a Transformer Encoder Layer",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/491",
+      "path": "problems/0491-build-a-transformer-encoder-layer",
+      "first_solved_at": "2026-12-30T07:48:24.261Z",
+      "last_pushed_at": "2026-12-30T07:48:24.261Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
