@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 13 problems · 1 labs · 1 math · 7 intuition
+**23** solved · 13 problems · 1 labs · 2 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2026-12-30 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-29 | [solution](math/0132-adam-bias-correction) |
 
 ## Intuition
