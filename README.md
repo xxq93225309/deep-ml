@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 19 problems · 2 labs · 4 math · 10 intuition
+**36** solved · 19 problems · 2 labs · 4 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-29 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-29 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-30 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
+| [Word order matters](https://www.deep-ml.com/intuition/word-order-matters) | easy | 2026-12-30 | [solution](intuition/word-order-matters-word-order-matters) |
 
 ---
 

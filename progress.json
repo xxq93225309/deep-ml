@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:04:00.303Z",
+  "generated_at": "2026-12-30T07:19:12.588Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -445,6 +445,19 @@
       "path": "problems/0914-numerically-stable-cross-entropy",
       "first_solved_at": "2026-12-30T02:03:59.665Z",
       "last_pushed_at": "2026-12-30T02:03:59.665Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:word-order-matters": {
+      "kind": "intuition",
+      "id": "word-order-matters",
+      "title": "Word order matters",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/word-order-matters",
+      "path": "intuition/word-order-matters-word-order-matters",
+      "first_solved_at": "2026-12-30T07:19:11.863Z",
+      "last_pushed_at": "2026-12-30T07:19:11.863Z",
       "language": "python",
       "lines": 10
     }
