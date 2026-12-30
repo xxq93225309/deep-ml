@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 13 problems · 1 labs · 1 math · 6 intuition
+**22** solved · 13 problems · 1 labs · 1 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-29 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
+| [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-30 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-29 | [solution](intuition/one-bad-batch-one-bad-batch) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-29 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-29 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
