@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 19 problems · 2 labs · 4 math · 11 intuition
+**37** solved · 19 problems · 2 labs · 4 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-29 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
 | [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-30 | [solution](intuition/dont-peek-don-t-peek) |
+| [Keep the original](https://www.deep-ml.com/intuition/keep-the-original) | easy | 2026-12-30 | [solution](intuition/keep-the-original-keep-the-original) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-30 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-30 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-29 | [solution](intuition/one-bad-batch-one-bad-batch) |
