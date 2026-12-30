@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:30:51.000Z",
+  "generated_at": "2026-12-30T01:43:40.847Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -395,6 +395,19 @@
       "last_pushed_at": "2026-12-30T01:30:50.403Z",
       "language": "python",
       "lines": 28
+    },
+    "intuition:random-no-shows": {
+      "kind": "intuition",
+      "id": "random-no-shows",
+      "title": "Random no-shows",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/random-no-shows",
+      "path": "intuition/random-no-shows-random-no-shows",
+      "first_solved_at": "2026-12-30T01:43:37.747Z",
+      "last_pushed_at": "2026-12-30T01:43:37.747Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
