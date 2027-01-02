@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 25 problems · 3 labs · 4 math · 13 intuition
+**46** solved · 25 problems · 3 labs · 5 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2026-12-30 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-29 | [solution](math/0132-adam-bias-correction) |
+| [ELBO Decomposition with Gaussian KL](https://www.deep-ml.com/math-problems/136) | medium | 2027-01-02 | [solution](math/0136-elbo-decomposition-with-gaussian-kl) |
 | [Multi-Head Attention: Parameters and FLOPs per Layer](https://www.deep-ml.com/math-problems/231) | medium | 2026-12-30 | [solution](math/0231-multi-head-attention-parameters-and-flops-per-layer) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-12-30 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
 

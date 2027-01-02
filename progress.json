@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:47:58.259Z",
+  "generated_at": "2027-01-02T02:23:54.910Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -577,6 +577,17 @@
       "last_pushed_at": "2027-01-02T01:47:57.589Z",
       "language": "python",
       "lines": 27
+    },
+    "math:136": {
+      "kind": "math",
+      "id": "136",
+      "title": "ELBO Decomposition with Gaussian KL",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/136",
+      "path": "math/0136-elbo-decomposition-with-gaussian-kl",
+      "first_solved_at": "2027-01-02T02:23:53.859Z",
+      "last_pushed_at": "2027-01-02T02:23:53.859Z"
     }
   }
 }
