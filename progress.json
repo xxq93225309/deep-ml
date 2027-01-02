@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:23:54.910Z",
+  "generated_at": "2027-01-02T02:36:21.758Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -588,6 +588,19 @@
       "path": "math/0136-elbo-decomposition-with-gaussian-kl",
       "first_solved_at": "2027-01-02T02:23:53.859Z",
       "last_pushed_at": "2027-01-02T02:23:53.859Z"
+    },
+    "problem:393": {
+      "kind": "problem",
+      "id": "393",
+      "title": "Implement Variational Autoencoder (VAE) Loss (ELBO)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/393",
+      "path": "problems/0393-implement-variational-autoencoder-vae-loss-elbo",
+      "first_solved_at": "2027-01-02T02:36:20.731Z",
+      "last_pushed_at": "2027-01-02T02:36:20.731Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
