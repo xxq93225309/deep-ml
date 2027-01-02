@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:36:21.758Z",
+  "generated_at": "2027-01-02T03:17:41.588Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -601,6 +601,19 @@
       "last_pushed_at": "2027-01-02T02:36:20.731Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1384": {
+      "kind": "problem",
+      "id": "1384",
+      "title": "Reparameterization Trick and the VAE Prior KL",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1384",
+      "path": "problems/1384-reparameterization-trick-and-the-vae-prior-kl",
+      "first_solved_at": "2027-01-02T03:17:40.746Z",
+      "last_pushed_at": "2027-01-02T03:17:40.746Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }

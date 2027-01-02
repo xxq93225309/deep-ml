@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 26 problems · 3 labs · 5 math · 13 intuition
+**48** solved · 27 problems · 3 labs · 5 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Compute a Gradient with PyTorch Autograd](https://www.deep-ml.com/problems/884) | easy | 2026-12-29 | [solution](problems/0884-compute-a-gradient-with-pytorch-autograd) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-12-29 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-12-29 | [solution](problems/0146-momentum-optimizer) |
+| [Reparameterization Trick and the VAE Prior KL](https://www.deep-ml.com/problems/1384) | easy | 2027-01-02 | [solution](problems/1384-reparameterization-trick-and-the-vae-prior-kl) |
 | [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-29 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
 | [Sinusoidal Positional Encoding](https://www.deep-ml.com/problems/906) | easy | 2026-12-30 | [solution](problems/0906-sinusoidal-positional-encoding) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-30 | [solution](problems/0490-build-scaled-dot-product-attention) |
