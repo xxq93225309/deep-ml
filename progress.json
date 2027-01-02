@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:37:19.234Z",
+  "generated_at": "2027-01-02T01:47:58.259Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -564,6 +564,19 @@
       "last_pushed_at": "2027-01-02T01:37:18.573Z",
       "language": "python",
       "lines": 19
+    },
+    "lab:8": {
+      "kind": "lab",
+      "id": "8",
+      "title": "Design Your Own Optimizer (NumPy)",
+      "difficulty": "medium",
+      "category": "Optimizers",
+      "url": "https://www.deep-ml.com/labs/8",
+      "path": "labs/0008-design-your-own-optimizer-numpy",
+      "first_solved_at": "2027-01-02T01:47:57.589Z",
+      "last_pushed_at": "2027-01-02T01:47:57.589Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
