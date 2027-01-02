@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:17:41.588Z",
+  "generated_at": "2027-01-02T07:05:10.456Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -614,6 +614,19 @@
       "last_pushed_at": "2027-01-02T03:17:40.746Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:174": {
+      "kind": "problem",
+      "id": "174",
+      "title": "Train a Simple GAN on 1D Gaussian Data",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/174",
+      "path": "problems/0174-train-a-simple-gan-on-1d-gaussian-data",
+      "first_solved_at": "2027-01-02T07:05:08.980Z",
+      "last_pushed_at": "2027-01-02T07:05:08.980Z",
+      "language": "python",
+      "lines": 124
     }
   }
 }

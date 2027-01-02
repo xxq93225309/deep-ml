@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 27 problems · 3 labs · 5 math · 13 intuition
+**49** solved · 28 problems · 3 labs · 5 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-30 | [solution](problems/0094-implement-multi-head-attention) |
 | [Pre-Norm GPT Transformer Block Forward Pass](https://www.deep-ml.com/problems/1056) | hard | 2026-12-30 | [solution](problems/1056-pre-norm-gpt-transformer-block-forward-pass) |
 | [Trade Compute for Memory with Gradient Checkpointing](https://www.deep-ml.com/problems/1342) | hard | 2027-01-02 | [solution](problems/1342-trade-compute-for-memory-with-gradient-checkpointing) |
+| [Train a Simple GAN on 1D Gaussian Data](https://www.deep-ml.com/problems/174) | hard | 2027-01-02 | [solution](problems/0174-train-a-simple-gan-on-1d-gaussian-data) |
 
 ## Labs
 
